@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Quiz Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+      <div class="container">
+        <h1 class="title">Math Quiz Game</h1>
+        <h2 class="subtitle">Permainan Kuis Matematika</h2>
+
+        <div class="language-selector">
+          <h3>Choose Language / Pilih Bahasa:</h3>
+          <button class="lang-btn active" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="id">Indonesia</button>
+        </div>
+
+        <div class="difficulty-selector">
+          <h3 class="difficulty-title">
+            Select Difficulty / Pilih Tingkat Kesulitan:
+          </h3>
+          <div class="difficulty-buttons">
+            <button class="difficulty-btn" data-difficulty="easy">
+              <span class="en-text">Easy</span>
+              <span class="id-text">Mudah</span>
+            </button>
+            <button class="difficulty-btn" data-difficulty="medium">
+              <span class="en-text">Medium</span>
+              <span class="id-text">Sedang</span>
+            </button>
+            <button class="difficulty-btn" data-difficulty="hard">
+              <span class="en-text">Hard</span>
+              <span class="id-text">Sulit</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="start-game" class="start-btn">
+          <span class="en-text">Start Game</span>
+          <span class="id-text">Mulai Permainan</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+      <div class="container">
+        <div class="game-header">
+          <div class="score-container">
+            <span class="score-label en-text">Score:</span>
+            <span class="score-label id-text">Skor:</span>
+            <span id="score">0</span>
+          </div>
+          <div class="timer-container">
+            <span class="timer-label en-text">Time:</span>
+            <span class="timer-label id-text">Waktu:</span>
+            <span id="timer">30</span>
+          </div>
+        </div>
+
+        <div class="question-container">
+          <h2 id="question-text">5 + 3 = ?</h2>
+          <div class="options">
+            <button class="option-btn" data-answer="8">8</button>
+            <button class="option-btn" data-answer="7">7</button>
+            <button class="option-btn" data-answer="9">9</button>
+            <button class="option-btn" data-answer="6">6</button>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <button id="back-to-menu" class="back-btn">
+            <span class="en-text">Back to Menu</span>
+            <span class="id-text">Kembali ke Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+      <div class="container">
+        <h2 class="result-title">
+          <span class="en-text">Game Over!</span>
+          <span class="id-text">Permainan Selesai!</span>
+        </h2>
+
+        <div class="result-stats">
+          <div class="stat">
+            <span class="stat-label en-text">Final Score:</span>
+            <span class="stat-label id-text">Skor Akhir:</span>
+            <span id="final-score">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label en-text">Correct Answers:</span>
+            <span class="stat-label id-text">Jawaban Benar:</span>
+            <span id="correct-answers">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label en-text">Total Questions:</span>
+            <span class="stat-label id-text">Total Pertanyaan:</span>
+            <span id="total-questions">0</span>
+          </div>
+        </div>
+
+        <div class="result-buttons">
+          <button id="play-again" class="play-again-btn">
+            <span class="en-text">Play Again</span>
+            <span class="id-text">Main Lagi</span>
+          </button>
+          <button id="back-to-welcome" class="back-btn">
+            <span class="en-text">Back to Menu</span>
+            <span class="id-text">Kembali ke Menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
